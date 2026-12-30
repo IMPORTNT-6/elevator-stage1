@@ -1,0 +1,8 @@
+Command: C:\Users\Mahdi\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\v5.5.5\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\esp\elevator_stage1\build\elevator_stage1.elf C:\esp\elevator_stage1\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Mahdi\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\v5.5.5\esp-idf\tools\idf.py'
+--- WARNING: GDB cannot open serial ports accessed as COMx
+--- NOTE: Using \\.\COM3 instead...
+--- esp-idf-monitor 1.11.0 on \\.\COM3 115200
+--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H
+--- 0x40080400: _invalid_pc_placeholder at C:/Espressif/v5.5.5/esp-idf/components/xtensa/xtensa_vectors.S:2259
+--- 0x40080644: call_start_cpu0 at C:/Espressif/v5.5.5/esp-idf/components/bootloader/subproject/main/bootloader_start.c:27
+

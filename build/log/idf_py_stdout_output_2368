@@ -1,0 +1,216 @@
+Command: C:\Users\Mahdi\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe C:\Espressif\v5.5.5\esp-idf\tools/idf_monitor.py -p COM3 -b 115200 --toolchain-prefix xtensa-esp32-elf- --target esp32 --revision 0 C:\esp\elevator_stage1\build\elevator_stage1.elf C:\esp\elevator_stage1\build\bootloader\bootloader.elf --force-color -m 'C:\Users\Mahdi\.espressif\python_env\idf5.5_py3.11_env\Scripts\python.exe' 'C:\Espressif\v5.5.5\esp-idf\tools\idf.py' '-p' 'COM3'
+ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:6280
+load:0x40078000,len:15836
+ho 0 tail 12 room 4
+load:0x40080400,len:3920
+entry 0x40080644
+[0;32mI (29) boot: ESP-IDF v5.5.5 2nd stage bootloader[0m
+[0;32mI (29) boot: compile time Dec 30 2026 15:11:27[0m
+[0;32mI (29) boot: Multicore bootloader[0m
+[0;32mI (31) boot: chip revision: v3.0[0m
+[0;32mI (33) boot.esp32: SPI Speed      : 40MHz[0m
+[0;32mI (37) boot.esp32: SPI Mode       : DIO[0m
+[0;32mI (41) boot.esp32: SPI Flash Size : 4MB[0m
+[0;32mI (44) boot: Enabling RNG early entropy source...[0m
+[0;32mI (49) boot: Partition Table:[0m
+[0;32mI (51) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (58) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (64) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (71) boot:  2 factory          factory app      00 00 00010000 00100000[0m
+[0;32mI (77) boot: End of partition table[0m
+[0;32mI (81) esp_image: segment 0: paddr=00010020 vaddr=3f400020 size=0a708h ( 42760) map[0m
+[0;32mI (103) esp_image: segment 1: paddr=0001a730 vaddr=3ffb0000 size=028c8h ( 10440) load[0m
+[0;32mI (107) esp_image: segment 2: paddr=0001d000 vaddr=40080000 size=03018h ( 12312) load[0m
+[0;32mI (112) esp_image: segment 3: paddr=00020020 vaddr=400d0020 size=14844h ( 84036) map[0m
+[0;32mI (143) esp_image: segment 4: paddr=0003486c vaddr=40083018 size=0a240h ( 41536) load[0m
+[0;32mI (159) esp_image: segment 5: paddr=0003eab4 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (166) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (166) boot: Disabling RNG early entropy source...[0m
+[0;32mI (177) cpu_start: Multicore app[0m
+[0;32mI (186) cpu_start: GPIO 3 and 1 are used as console UART I/O pins[0m
+[0;32mI (186) cpu_start: Pro cpu start user code[0m
+[0;32mI (186) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (188) app_init: Application information:[0m
+[0;32mI (192) app_init: Project name:     elevator_stage1[0m
+[0;32mI (196) app_init: App version:      4a41446-dirty[0m
+[0;32mI (201) app_init: Compile time:     Dec 30 2026 15:10:51[0m
+[0;32mI (206) app_init: ELF file SHA256:  12978a6d2...[0m
+[0;32mI (210) app_init: ESP-IDF:          v5.5.5[0m
+[0;32mI (214) efuse_init: Min chip rev:     v0.0[0m
+[0;32mI (218) efuse_init: Max chip rev:     v3.99 [0m
+[0;32mI (222) efuse_init: Chip rev:         v3.0[0m
+[0;32mI (226) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (232) heap_init: At 3FFAE6E0 len 00001920 (6 KiB): DRAM[0m
+[0;32mI (237) heap_init: At 3FFB31B0 len 0002CE50 (179 KiB): DRAM[0m
+[0;32mI (242) heap_init: At 3FFE0440 len 00003AE0 (14 KiB): D/IRAM[0m
+[0;32mI (248) heap_init: At 3FFE4350 len 0001BCB0 (111 KiB): D/IRAM[0m
+[0;32mI (253) heap_init: At 4008D258 len 00012DA8 (75 KiB): IRAM[0m
+[0;32mI (260) spi_flash: detected chip: boya[0m
+[0;32mI (262) spi_flash: flash io: dio[0m
+[0;32mI (265) main_task: Started on CPU0[0m
+[0;32mI (265) main_task: Calling app_main()[0m
+[0;32mI (265) ELEVATOR: ======================================[0m
+[0;32mI (275) ELEVATOR: THREE FLOOR ELEVATOR SYSTEM[0m
+[0;32mI (275) ELEVATOR: ESP32 + FREERTOS + FSM + PETRI + SDF[0m
+[0;32mI (275) ELEVATOR: ======================================[0m
+[0;32mI (345) ELEVATOR: Elevator initialized at Floor 1[0m
+[0;32mI (345) ELEVATOR: PETRI MARKING: P0=1 P1=0 P2=0 P3=0 P4=0 P5=0[0m
+[0;32mI (345) ELEVATOR: Button task initialized[0m
+[0;32mI (355) ELEVATOR: LCD 1602A initialized[0m
+[0;32mI (355) ELEVATOR: Elevator FSM initialized[0m
+[0;32mI (355) ELEVATOR: Petri Net initialized[0m
+[0;32mI (365) ELEVATOR: SDF door interlock initialized[0m
+[0;32mI (365) ELEVATOR: Three-floor elevator ready![0m
+[0;32mI (375) main_task: Returned from app_main()[0m
+[0;32mI (4865) ELEVATOR: BUTTON EVENT: Floor 3[0m
+[0;32mI (4865) ELEVATOR: PETRI T0: Initial request accepted[0m
+[0;32mI (4865) ELEVATOR: Current floor: 1 | Destination: 3[0m
+[0;32mI (4865) ELEVATOR: PETRI T1: P0 consumed, P4 marked[0m
+[0;32mI (4865) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=1 P4=1 P5=0[0m
+[0;32mI (4875) ELEVATOR: FSM STATE: MOVING_UP[0m
+[0;32mI (4885) ELEVATOR: Moving from Floor 1 to Floor 3[0m
+[0;32mI (6385) ELEVATOR: Elevator reached Floor 2[0m
+[0;32mI (7885) ELEVATOR: Elevator reached Floor 3[0m
+[0;32mI (7885) ELEVATOR: PETRI T2: Floor 3 request token consumed[0m
+[0;32mI (7885) ELEVATOR: PETRI T3: Floor 3 service completed[0m
+[0;32mI (7885) ELEVATOR: PETRI P5: Served count = 1[0m
+[0;32mI (7895) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=0 P4=1 P5=1[0m
+[0;32mI (7895) ELEVATOR: FSM STATE: DOOR_OPENING[0m
+[0;32mI (7905) ELEVATOR: Door opening...[0m
+[0;32mI (8605) ELEVATOR: FSM STATE: DOOR_OPEN[0m
+[0;32mI (8605) ELEVATOR: Door open - waiting 5 seconds[0m
+[0;32mI (13605) ELEVATOR: Checking passenger load before closing[0m
+[0;32mI (13605) ELEVATOR: ========== SDF CHECK START ==========[0m
+[0;32mI (13605) ELEVATOR: SDF Actor A: Sample 1 = 118 kg[0m
+[0;32mI (14105) ELEVATOR: SDF Actor A: Sample 2 = 120 kg[0m
+[0;32mI (14605) ELEVATOR: SDF Actor A: Sample 3 = 122 kg[0m
+[0;32mI (15105) ELEVATOR: SDF Actor A: Sample 4 = 120 kg[0m
+[0;32mI (15605) ELEVATOR: SDF Actor B: Average load = 120 kg[0m
+[0;32mI (15605) ELEVATOR: SDF Actor C: LOAD NORMAL[0m
+[0;32mI (15605) ELEVATOR: Average: 120 kg | Limit: 300 kg[0m
+[0;32mI (15615) ELEVATOR: SDF RESULT: Average = 120 kg | Overload = NO[0m
+[0;32mI (15615) ELEVATOR: ========== SDF CHECK COMPLETE ==========[0m
+[0;32mI (15615) ELEVATOR: LOAD NORMAL - Door closing permitted[0m
+[0;32mI (15625) ELEVATOR: FSM STATE: DOOR_CLOSING[0m
+[0;32mI (15635) ELEVATOR: Door closing...[0m
+[0;32mI (16335) ELEVATOR: Door successfully closed[0m
+[0;32mI (16335) ELEVATOR: PETRI T4: Elevator available token restored[0m
+[0;32mI (16335) ELEVATOR: PETRI MARKING: P0=1 P1=0 P2=0 P3=0 P4=0 P5=1[0m
+[0;32mI (16335) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (16345) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (16345) ELEVATOR: Elevator waiting for requests[0m
+[0;32mI (37905) ELEVATOR: BUTTON EVENT: Floor 2[0m
+[0;32mI (37905) ELEVATOR: PETRI T0: Initial request accepted[0m
+[0;32mI (37905) ELEVATOR: Current floor: 3 | Destination: 2[0m
+[0;32mI (37905) ELEVATOR: PETRI T1: P0 consumed, P4 marked[0m
+[0;32mI (37905) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=1 P3=0 P4=1 P5=1[0m
+[0;32mI (37915) ELEVATOR: FSM STATE: MOVING_DOWN[0m
+[0;32mI (37925) ELEVATOR: Moving from Floor 3 to Floor 2[0m
+[0;32mI (39425) ELEVATOR: Elevator reached Floor 2[0m
+[0;32mI (39425) ELEVATOR: PETRI T2: Floor 2 request token consumed[0m
+[0;32mI (39425) ELEVATOR: PETRI T3: Floor 2 service completed[0m
+[0;32mI (39425) ELEVATOR: PETRI P5: Served count = 2[0m
+[0;32mI (39435) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=0 P4=1 P5=2[0m
+[0;32mI (39435) ELEVATOR: FSM STATE: DOOR_OPENING[0m
+[0;32mI (39445) ELEVATOR: Door opening...[0m
+[0;32mI (40145) ELEVATOR: FSM STATE: DOOR_OPEN[0m
+[0;32mI (40145) ELEVATOR: Door open - waiting 5 seconds[0m
+[0;32mI (45145) ELEVATOR: Checking passenger load before closing[0m
+[0;32mI (45145) ELEVATOR: ========== SDF CHECK START ==========[0m
+[0;32mI (45145) ELEVATOR: SDF Actor A: Sample 1 = 118 kg[0m
+[0;32mI (45645) ELEVATOR: SDF Actor A: Sample 2 = 120 kg[0m
+[0;32mI (46145) ELEVATOR: SDF Actor A: Sample 3 = 122 kg[0m
+[0;32mI (46645) ELEVATOR: SDF Actor A: Sample 4 = 120 kg[0m
+[0;32mI (47145) ELEVATOR: SDF Actor B: Average load = 120 kg[0m
+[0;32mI (47145) ELEVATOR: SDF Actor C: LOAD NORMAL[0m
+[0;32mI (47145) ELEVATOR: Average: 120 kg | Limit: 300 kg[0m
+[0;32mI (47155) ELEVATOR: SDF RESULT: Average = 120 kg | Overload = NO[0m
+[0;32mI (47155) ELEVATOR: ========== SDF CHECK COMPLETE ==========[0m
+[0;32mI (47155) ELEVATOR: LOAD NORMAL - Door closing permitted[0m
+[0;32mI (47165) ELEVATOR: FSM STATE: DOOR_CLOSING[0m
+[0;32mI (47175) ELEVATOR: Door closing...[0m
+[0;32mI (47875) ELEVATOR: Door successfully closed[0m
+[0;32mI (47875) ELEVATOR: PETRI T4: Elevator available token restored[0m
+[0;32mI (47875) ELEVATOR: PETRI MARKING: P0=1 P1=0 P2=0 P3=0 P4=0 P5=2[0m
+[0;32mI (47875) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (47885) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (47885) ELEVATOR: Elevator waiting for requests[0m
+[0;32mI (454845) ELEVATOR: BUTTON EVENT: Floor 3[0m
+[0;32mI (454845) ELEVATOR: PETRI T0: Initial request accepted[0m
+[0;32mI (454845) ELEVATOR: Current floor: 2 | Destination: 3[0m
+[0;32mI (454845) ELEVATOR: PETRI T1: P0 consumed, P4 marked[0m
+[0;32mI (454845) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=1 P4=1 P5=2[0m
+[0;32mI (454855) ELEVATOR: FSM STATE: MOVING_UP[0m
+[0;32mI (454865) ELEVATOR: Moving from Floor 2 to Floor 3[0m
+[0;32mI (456365) ELEVATOR: Elevator reached Floor 3[0m
+[0;32mI (456365) ELEVATOR: PETRI T2: Floor 3 request token consumed[0m
+[0;32mI (456365) ELEVATOR: PETRI T3: Floor 3 service completed[0m
+[0;32mI (456365) ELEVATOR: PETRI P5: Served count = 3[0m
+[0;32mI (456375) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=0 P4=1 P5=3[0m
+[0;32mI (456375) ELEVATOR: FSM STATE: DOOR_OPENING[0m
+[0;32mI (456385) ELEVATOR: Door opening...[0m
+[0;32mI (457085) ELEVATOR: FSM STATE: DOOR_OPEN[0m
+[0;32mI (457085) ELEVATOR: Door open - waiting 5 seconds[0m
+[0;32mI (462085) ELEVATOR: Checking passenger load before closing[0m
+[0;32mI (462085) ELEVATOR: ========== SDF CHECK START ==========[0m
+[0;32mI (462085) ELEVATOR: SDF Actor A: Sample 1 = 118 kg[0m
+[0;32mI (462585) ELEVATOR: SDF Actor A: Sample 2 = 120 kg[0m
+[0;32mI (463085) ELEVATOR: SDF Actor A: Sample 3 = 122 kg[0m
+[0;32mI (463585) ELEVATOR: SDF Actor A: Sample 4 = 120 kg[0m
+[0;32mI (464085) ELEVATOR: SDF Actor B: Average load = 120 kg[0m
+[0;32mI (464085) ELEVATOR: SDF Actor C: LOAD NORMAL[0m
+[0;32mI (464085) ELEVATOR: Average: 120 kg | Limit: 300 kg[0m
+[0;32mI (464095) ELEVATOR: SDF RESULT: Average = 120 kg | Overload = NO[0m
+[0;32mI (464095) ELEVATOR: ========== SDF CHECK COMPLETE ==========[0m
+[0;32mI (464095) ELEVATOR: LOAD NORMAL - Door closing permitted[0m
+[0;32mI (464105) ELEVATOR: FSM STATE: DOOR_CLOSING[0m
+[0;32mI (464115) ELEVATOR: Door closing...[0m
+[0;32mI (464815) ELEVATOR: Door successfully closed[0m
+[0;32mI (464815) ELEVATOR: PETRI T4: Elevator available token restored[0m
+[0;32mI (464815) ELEVATOR: PETRI MARKING: P0=1 P1=0 P2=0 P3=0 P4=0 P5=3[0m
+[0;32mI (464815) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (464825) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (464825) ELEVATOR: Elevator waiting for requests[0m
+[0;32mI (471115) ELEVATOR: BUTTON EVENT: Floor 1[0m
+[0;32mI (471115) ELEVATOR: PETRI T0: Initial request accepted[0m
+[0;32mI (471115) ELEVATOR: Current floor: 3 | Destination: 1[0m
+[0;32mI (471115) ELEVATOR: PETRI T1: P0 consumed, P4 marked[0m
+[0;32mI (471115) ELEVATOR: PETRI MARKING: P0=0 P1=1 P2=0 P3=0 P4=1 P5=3[0m
+[0;32mI (471125) ELEVATOR: FSM STATE: MOVING_DOWN[0m
+[0;32mI (471135) ELEVATOR: Moving from Floor 3 to Floor 1[0m
+[0;32mI (472635) ELEVATOR: Elevator reached Floor 2[0m
+[0;32mI (474135) ELEVATOR: Elevator reached Floor 1[0m
+[0;32mI (474135) ELEVATOR: PETRI T2: Floor 1 request token consumed[0m
+[0;32mI (474135) ELEVATOR: PETRI T3: Floor 1 service completed[0m
+[0;32mI (474135) ELEVATOR: PETRI P5: Served count = 4[0m
+[0;32mI (474145) ELEVATOR: PETRI MARKING: P0=0 P1=0 P2=0 P3=0 P4=1 P5=4[0m
+[0;32mI (474145) ELEVATOR: FSM STATE: DOOR_OPENING[0m
+[0;32mI (474155) ELEVATOR: Door opening...[0m
+[0;32mI (474855) ELEVATOR: FSM STATE: DOOR_OPEN[0m
+[0;32mI (474855) ELEVATOR: Door open - waiting 5 seconds[0m
+[0;32mI (479855) ELEVATOR: Checking passenger load before closing[0m
+[0;32mI (479855) ELEVATOR: ========== SDF CHECK START ==========[0m
+[0;32mI (479855) ELEVATOR: SDF Actor A: Sample 1 = 118 kg[0m
+[0;32mI (480355) ELEVATOR: SDF Actor A: Sample 2 = 120 kg[0m
+[0;32mI (480855) ELEVATOR: SDF Actor A: Sample 3 = 122 kg[0m
+[0;32mI (481355) ELEVATOR: SDF Actor A: Sample 4 = 120 kg[0m
+[0;32mI (481855) ELEVATOR: SDF Actor B: Average load = 120 kg[0m
+[0;32mI (481855) ELEVATOR: SDF Actor C: LOAD NORMAL[0m
+[0;32mI (481855) ELEVATOR: Average: 120 kg | Limit: 300 kg[0m
+[0;32mI (481865) ELEVATOR: SDF RESULT: Average = 120 kg | Overload = NO[0m
+[0;32mI (481865) ELEVATOR: ========== SDF CHECK COMPLETE ==========[0m
+[0;32mI (481865) ELEVATOR: LOAD NORMAL - Door closing permitted[0m
+[0;32mI (481875) ELEVATOR: FSM STATE: DOOR_CLOSING[0m
+[0;32mI (481885) ELEVATOR: Door closing...[0m
+[0;32mI (482585) ELEVATOR: Door successfully closed[0m
+[0;32mI (482585) ELEVATOR: PETRI T4: Elevator available token restored[0m
+[0;32mI (482585) ELEVATOR: PETRI MARKING: P0=1 P1=0 P2=0 P3=0 P4=0 P5=4[0m
+[0;32mI (482585) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (482595) ELEVATOR: FSM STATE: IDLE[0m
+[0;32mI (482595) ELEVATOR: Elevator waiting for requests[0m

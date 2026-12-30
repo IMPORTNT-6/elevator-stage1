@@ -1,7 +1,7 @@
 {
     "version":            "1.2",
     "project_name":       "elevator_stage1",
-    "project_version":    "1",
+    "project_version":    "4a41446-dirty",
     "project_path":       "C:/esp/elevator_stage1",
     "idf_path":           "C:/Espressif/v5.5.5/esp-idf",
     "build_dir":          "C:/esp/elevator_stage1/build",
